@@ -21,3 +21,8 @@ dev   = ["pytest>=7.0", "ruff"]
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["obsidian_sdk*"]
+
+[tool.pytest.ini_options]
+filterwarnings = [
+    "ignore::DeprecationWarning:frontmatter",
+]
