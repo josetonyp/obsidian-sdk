@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obsidian-sdk"
+version = "0.1.0"
+description = "Python SDK for managing Obsidian vault files"
+requires-python = ">=3.11"
+dependencies = [
+    "python-frontmatter>=1.1",
+]
+
+[project.optional-dependencies]
+image = ["pytesseract>=0.3", "Pillow>=10"]
+pdf   = ["pdfplumber>=0.11"]
+docs  = ["python-docx>=1.1"]
+all   = ["obsidian-sdk[image,pdf,docs]"]
+dev   = ["pytest>=7.0", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["obsidian_sdk*"]
