@@ -5,7 +5,8 @@ from pathlib import Path
 
 import frontmatter
 
-from ..types import Link, Tag
+from ..types.link import Link
+from ..types.tag import Tag
 from .base import FileParser
 
 _INLINE_TAG_RE = re.compile(r"(?<!\S)#([A-Za-z_/][A-Za-z0-9_/\-]*)")

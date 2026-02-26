@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from .health import find_orphans
-from .note import Note
+from .types.note import Note
 from .parsers import DocumentParser, ImageParser, MarkdownParser, PDFParser
 from .parsers.base import FileParser
 from .scanner import VaultScanner

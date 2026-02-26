@@ -6,7 +6,7 @@ from pathlib import Path
 from obsidian_sdk import Vault
 from obsidian_sdk.types import VaultFile
 
-FIXTURES = Path(__file__).parent.parent / "fixtures" / "obsidian_vault"
+FIXTURES = Path(__file__).parent.parent.parent / "fixtures" / "obsidian_vault"
 
 
 class TestVaultTags(unittest.TestCase):

@@ -1,6 +1,6 @@
 from .obsidian import LinkRef, Obsidian, SearchMatch
 from .local import LocalVaultCLI
-from .note import Note
+from .types.note import Note
 from .types import Link, Tag, VaultFile
 from .vault import Vault
 

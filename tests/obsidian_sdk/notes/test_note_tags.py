@@ -6,7 +6,7 @@ from pathlib import Path
 from obsidian_sdk import Note
 from obsidian_sdk.types import Tag
 
-FIXTURES = Path(__file__).parent.parent / "fixtures" / "obsidian_vault"
+FIXTURES = Path(__file__).parent.parent.parent / "fixtures" / "obsidian_vault"
 
 
 class TestNoteTags(unittest.TestCase):

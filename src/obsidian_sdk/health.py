@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from .note import Note
+from .types.note import Note
 from .types import VaultFile
 
 

@@ -7,7 +7,7 @@ import re
 
 import frontmatter
 
-from .note import Note
+from .types.note import Note
 from .vault import Vault
 from .types import Link, Tag
 

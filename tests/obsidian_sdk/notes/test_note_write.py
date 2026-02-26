@@ -7,7 +7,7 @@ from pathlib import Path
 
 from obsidian_sdk import Note
 
-FIXTURES = Path(__file__).parent.parent / "fixtures" / "obsidian_vault"
+FIXTURES = Path(__file__).parent.parent.parent / "fixtures" / "obsidian_vault"
 
 
 class TestNoteWriteOperations(unittest.TestCase):
@@ -41,7 +41,8 @@ class TestNoteWriteOperations(unittest.TestCase):
     def test_update_header_replaces_existing_h1(self) -> None:
         note = Note(self._tmpdir / "root.md")
         note.update_header("Updated Title")
-        self.assertEqual(Note(self._tmpdir / "root.md").header, "Updated Title")
+        self.assertEqual(
+            Note(self._tmpdir / "root.md").header, "Updated Title")
 
     def test_update_header_adds_h1_when_missing(self) -> None:
         path = self._tmpdir / "note_l3.md"

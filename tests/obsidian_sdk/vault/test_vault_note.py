@@ -5,7 +5,7 @@ from pathlib import Path
 
 from obsidian_sdk import Note, Vault
 
-FIXTURES = Path(__file__).parent.parent / "fixtures" / "obsidian_vault"
+FIXTURES = Path(__file__).parent.parent.parent / "fixtures" / "obsidian_vault"
 
 
 class TestVaultNote(unittest.TestCase):

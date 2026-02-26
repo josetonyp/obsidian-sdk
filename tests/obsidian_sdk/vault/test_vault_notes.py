@@ -5,7 +5,7 @@ from pathlib import Path
 
 from obsidian_sdk import Note, Vault
 
-FIXTURES = Path(__file__).parent.parent / "fixtures" / "obsidian_vault"
+FIXTURES = Path(__file__).parent.parent.parent / "fixtures" / "obsidian_vault"
 
 EXPECTED_MD_NAMES = {n for n in {
     "root.md", "note_l1.md", "note_l2.md", "note_l3.md",
